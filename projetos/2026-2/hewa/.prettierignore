@@ -1,0 +1,20 @@
+# Dependências
+node_modules/
+
+# Build output
+.next/
+out/
+build/
+
+# Gerados
+*.tsbuildinfo
+next-env.d.ts
+package-lock.json
+
+# Firmware (C/C++ — fora do escopo do Prettier)
+firmware/
+
+# Outros
+.git/
+.vercel/
+public/
