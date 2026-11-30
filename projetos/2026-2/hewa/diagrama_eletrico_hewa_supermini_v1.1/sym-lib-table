@@ -1,0 +1,6 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "HeWa_ESP32-S3-SuperMini") (type "KiCad") (uri "${KIPRJMOD}/libraries/HeWa_ESP32-S3-SuperMini_KiCad_v2/HeWa_ESP32-S3-SuperMini.kicad_sym") (options "") (descr ""))
+	(lib (name "HeWa_Sensors") (type "KiCad") (uri "${KIPRJMOD}/libraries/HeWa_Sensors_KiCad10/HeWa_Sensors.kicad_sym") (options "") (descr ""))
+	(lib (name "TP4056_breakout") (type "KiCad") (uri "C:/Users/danie/Downloads/tp4056-breakout-main/tp4056-breakout-main/TP4056_breakout.kicad_sym") (options "") (descr ""))
+)
